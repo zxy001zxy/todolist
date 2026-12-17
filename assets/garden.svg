@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300" height="210" viewBox="0 0 300 210">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#f3f7fd"/><stop offset=".55" stop-color="#d7f0f8"/><stop offset="1" stop-color="#fff5cd"/>
+    </linearGradient>
+    <path id="sail" d="M-1 0V-46H12L6-12H2V0Z" fill="#fff" stroke="#81adbb" stroke-width="1.6" stroke-linejoin="round"/>
+    <g id="tree">
+      <path d="M0 1V-22" stroke="#518c85" stroke-width="3"/>
+      <path d="M0-39C9-39 17-7 0-7S-9-39 0-39" fill="#478f7e"/>
+      <path d="M0-39C-9-39-17-7 0-7Z" fill="#71ba89"/>
+    </g>
+    <g id="bloom">
+      <path d="M0 23V1" stroke="#387961" stroke-width="2"/>
+      <path d="M0 18Q1 8 10 9q-1 7-10 9M0 13q-2-8-10-7 0 6 10 7" fill="#9ed273"/>
+      <path d="M0 0C-13-10 13-10 0 0C8-14 14 7 0 0C14 5-3 16 0 0C3 16-14 5 0 0C-14 7-8-14 0 0Z" fill="#ffd869"/>
+      <circle r="3.2" fill="#ee9041"/>
+    </g>
+  </defs>
+  <rect width="300" height="135" fill="url(#sky)"/>
+  <circle cx="220" cy="78" r="26" fill="#ffe499"/>
+  <path fill="#fff" d="M11 61q0-7 11-7 4-14 16-8 10-15 20 6 10 0 12 9ZM164 82q4-8 14-8c3-13 21-12 26-4q15-3 20 12ZM239 48q3-6 8-5 6-13 16-6 11-3 15 6 7-1 10 5Z"/>
+  <path d="M141 44q6-1 9 4 1-6 8-7M161 35q4-1 7 3 0-4 5-6" stroke="#82b1bd" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+  <path d="M0 103q23-8 70 7 41-23 95 5 40-25 79-6 33-20 56-16v46H0Z" fill="#acdbbd"/>
+  <path d="M0 114q42-17 102 8 55 25 120-9 35-14 78-3v52H0Z" fill="#88c595"/>
+  <use xlink:href="#tree" transform="translate(246 123) scale(.6)"/>
+  <use xlink:href="#tree" transform="translate(258 124) scale(.86)"/>
+  <use xlink:href="#tree" transform="translate(278 119) scale(.58)"/>
+  <path d="M0 146q68-37 141-13t159-21v66H0Z" fill="#bedc79"/>
+  <path fill="#9ad17e" d="M0 127q65-22 154 9t146-8v62H0Z"/>
+  <path d="M0 149q59-20 146 2t154-10v69H0Z" fill="#70bb7e"/>
+  <path fill="#ffecad" d="M93 123q97 11 57 28c-59 29 56 14 72 59h-62c5-21-115-31-35-59q53-17-32-25Z"/>
+  <g transform="translate(94 79)">
+    <path d="M-15 0h30l7 45h-44Z" fill="#fffbeb"/>
+    <path d="M7 1h8l7 44H9Z" fill="#f9dfb8"/>
+    <path d="M-21 2q2-15 21-23Q18-14 21 2Z" fill="#db6e55"/>
+    <path d="M-23 1h46" stroke="#ac5b47" stroke-width="4" stroke-linecap="round"/>
+    <path d="M-5 45V33a5 5 0 0 1 10 0v12M-3 13h6v7h-6Z" fill="#598491"/>
+    <g transform="rotate(32)">
+      <use xlink:href="#sail"/>
+      <use xlink:href="#sail" transform="rotate(90)"/>
+      <use xlink:href="#sail" transform="rotate(180)"/>
+      <use xlink:href="#sail" transform="rotate(270)"/>
+    </g>
+    <circle r="5" fill="#f6b464" stroke="#b55d4a" stroke-width="2"/>
+  </g>
+  <use xlink:href="#tree" transform="translate(25 130) scale(1.25)"/>
+  <use xlink:href="#tree" transform="translate(42 131) scale(.93)"/>
+  <use xlink:href="#tree" transform="translate(188 140) scale(.66)"/>
+  <use xlink:href="#tree" transform="translate(201 140) scale(.97)"/>
+  <path fill="#519d73" d="M0 154q57-4 123 56H0ZM191 210q59-45 109-46v46Z"/>
+  <path fill="#38896d" d="M0 180q46-12 99 30H0ZM226 210q26-20 74-21v21Z"/>
+  <g fill="#ffed9f">
+    <circle cx="50" cy="148" r="2"/><circle cx="65" cy="155" r="2"/><circle cx="74" cy="147" r="2"/>
+    <circle cx="203" cy="165" r="2"/><circle cx="227" cy="171" r="2"/><circle cx="248" cy="161" r="2"/>
+  </g>
+  <use xlink:href="#bloom" transform="translate(17 177) rotate(-13) scale(1.5)"/>
+  <use xlink:href="#bloom" transform="translate(42 191) rotate(9)"/>
+  <use xlink:href="#bloom" transform="translate(65 186) rotate(-14) scale(1.3)"/>
+  <use xlink:href="#bloom" transform="translate(94 201) scale(.87)"/>
+  <use xlink:href="#bloom" transform="translate(229 201) rotate(-9) scale(.85)"/>
+  <use xlink:href="#bloom" transform="translate(255 186) rotate(10) scale(1.4)"/>
+  <use xlink:href="#bloom" transform="translate(276 196) rotate(11)"/>
+  <use xlink:href="#bloom" transform="translate(293 175) rotate(14) scale(1.6)"/>
+</svg>

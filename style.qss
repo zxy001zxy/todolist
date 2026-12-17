@@ -1,0 +1,59 @@
+QMainWindow, QDialog, QWidget#page, QWidget#tasks, QScrollArea {
+    background: #ffffff;
+    color: #1c2b46;
+    border: 0;
+}
+QFrame#sidebar { background: #f3f7fd; border-right: 1px solid #e8eef7; }
+QPushButton { background: transparent; color: #53637d; border: 0; border-radius: 7px; }
+QPushButton:hover, QPushButton:focus { background: #e7eeff; color: #335fd9; }
+QPushButton:pressed { background: #dae6ff; }
+QPushButton#delete:hover, QPushButton#delete:focus { background: #ffe8e6; }
+QPushButton#danger { color: white; background: #cf4049; }
+QPushButton#danger:hover, QPushButton#danger:focus { background: #b52f39; }
+QPushButton#outline { border: 1px solid #dce4ef; padding: 0 13px; }
+QPushButton#calendarToggle { color: #345fcd; background: #f1f5ff; border: 1px solid #dae5ff; }
+QPushButton#calendarToggle:checked, QPushButton#calendarToggle:hover { background: #e3ecff; }
+QPushButton#pin { border: 1px solid #d7e1f2; background: #ffffff; }
+QPushButton#pin:hover { background: #e7eeff; }
+QPushButton#pin:checked { border-color: #406ded; background: #406ded; color: white; }
+QPushButton#pin:checked:hover { background: #2e59d8; }
+QPushButton#primary { color: white; background: #406ded; padding: 0 16px; }
+QPushButton#primary:hover, QPushButton#primary:focus { background: #2e59d8; }
+QPushButton#primary:pressed { background: #224ab7; }
+QPushButton#primary:disabled { background: #a0b6f2; }
+QFrame#quick { background: #f8faff; border: 1px solid #d9e3f6; border-radius: 12px; }
+QFrame#quick[active="true"] { background: #ffffff; border: 1px solid #85a6fb; }
+QLineEdit, QDateEdit, QPlainTextEdit {
+    color: #1c2b46; background: #ffffff; border: 1px solid #d5dfef;
+    padding: 7px 10px; border-radius: 8px; selection-background-color: #406ded;
+}
+QLineEdit:focus, QDateEdit:focus, QPlainTextEdit:focus { border: 1px solid #7197f7; }
+TitleEdit { padding: 4px 7px; }
+QPlainTextEdit#input { background: transparent; border: none; padding: 0; }
+QFrame#filters { background: white; border-bottom: 1px solid #e8edf4; }
+QPushButton#filter { border-radius: 0; padding: 0 4px; border-bottom: 2px solid transparent; color: #6c7b94; }
+QPushButton#filter:checked { color: #3766ea; }
+QPushButton#filter:hover { background: #f6f9ff; color: #3766ea; }
+QFrame#taskRow { background: white; border-bottom: 1px solid #ecf0f7; }
+QFrame#taskRow:hover { background: #f8faff; }
+QScrollArea#imageStrip { background: transparent; border: 0; }
+QScrollArea#imageStrip QScrollBar:horizontal { height: 6px; background: transparent; }
+QScrollArea#imageStrip QScrollBar::handle:horizontal { background: #c7d3e6; min-width: 24px; border-radius: 3px; }
+QScrollArea#imageStrip QScrollBar::add-line:horizontal, QScrollArea#imageStrip QScrollBar::sub-line:horizontal { width: 0; }
+QPushButton#thumbnail { background: #f2f5fa; border: 1px solid #dce4ef; }
+QPushButton#thumbnail:hover, QPushButton#thumbnail:focus { border: 1px solid #7197f7; background: #e7eeff; }
+QPushButton#removeImage { border-radius: 10px; background: rgba(28,43,70,200); }
+QPushButton#removeImage:hover, QPushButton#removeImage:focus { background: #cf4049; }
+QGraphicsView#preview { background: #f3f7fd; border: none; border-radius: 8px; }
+QScrollBar:vertical { width: 7px; background: transparent; }
+QScrollBar::handle:vertical { background: #c7d3e6; min-height: 26px; border-radius: 3px; }
+QScrollBar::handle:vertical:hover { background: #9aaecb; }
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0; }
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical { background: transparent; }
+QToolTip { background: #243451; color: white; padding: 5px; border: 0; }
+QDateEdit::drop-down { width: 38px; border: none; subcontrol-position: center right; }
+QDateEdit::down-arrow { image: url("@assets/calendar.svg"); width: 18px; height: 18px; }
+QCalendarWidget QWidget#qt_calendar_navigationbar { background: #406ded; padding: 4px; }
+QCalendarWidget QToolButton { color: white; border: 0; padding: 6px; }
+QCalendarWidget QToolButton:hover { background: #537ff4; border-radius: 5px; }
+QCalendarWidget QAbstractItemView { outline: 0; selection-background-color: #406ded; }

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300" height="210" viewBox="0 0 300 210">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#f3f7fd"/><stop offset=".52" stop-color="#d7f0ec"/><stop offset="1" stop-color="#fff2c9"/>
+    </linearGradient>
+    <linearGradient id="canvas" x2=".25" y2="1">
+      <stop stop-color="#ffc064"/><stop offset="1" stop-color="#f38241"/>
+    </linearGradient>
+    <path id="fir" d="M0 0L-9 23L-4 21L-14 40L-7 38L-17 56H17L7 38L14 40L4 21L9 23Z"/>
+  </defs>
+  <rect width="300" height="134" fill="url(#sky)"/>
+  <circle cx="107" cy="81" r="30" fill="#ffda82"/>
+  <path d="M12 50q3-6 12-5q5-17 23-10q9-4 15 9q11 0 12 6ZM192 70q1-7 11-7q7-16 18-10q15-23 33 6q11-6 17 5q11 0 12 6Z" fill="#fff" opacity=".83"/>
+  <path d="M149 38q5-1 8 4q1-5 9-7m-2 18q4 0 6 3q3-5 8-4" stroke="#6ca6ab" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+  <path d="M0 78L40 60L81 89L100 87L134 98L193 64L223 83L244 80L300 112V157H0Z" fill="#b1ded5"/>
+  <path d="M0 94L26 89L47 93L77 83L127 111L162 107L208 96L266 69L300 80V150H0Z" fill="#8bcbc3"/>
+  <path d="M0 100Q63 97 117 123Q201 105 300 92V170H0Z" fill="#6bb5ad"/>
+  <g fill="#4c9c94">
+    <use xlink:href="#fir" transform="translate(16 73) scale(1.2)"/><use xlink:href="#fir" transform="translate(51 89) scale(.98)"/>
+    <use xlink:href="#fir" transform="translate(71 107) scale(.65)"/><use xlink:href="#fir" transform="translate(226 101) scale(.72)"/>
+    <use xlink:href="#fir" transform="translate(246 75) scale(1.1)"/><use xlink:href="#fir" transform="translate(276 58) scale(1.5)"/>
+    <path d="M0 124Q160 143 300 118V173H0Z"/>
+  </g>
+  <path d="M0 156Q135 110 300 145V210H0Z" fill="#a5d69f"/>
+  <path d="M0 150Q151 169 300 141V210H0Z" fill="#83c589"/>
+  <path d="M179 173Q111 180 78 210H157Q134 194 192 173Z" fill="#f8df9b"/>
+  <g fill="#2d827e">
+    <use xlink:href="#fir" transform="translate(13 39) scale(2.2)"/><use xlink:href="#fir" transform="translate(49 75) scale(1.55)"/>
+    <use xlink:href="#fir" transform="translate(268 84) scale(1.6)"/><use xlink:href="#fir" transform="translate(298 34) scale(2.35)"/>
+  </g>
+  <ellipse cx="151" cy="176" rx="72" ry="6" fill="#539d6b"/>
+  <path d="M85 177L113 119H179L213 177Z" fill="url(#canvas)"/>
+  <path d="M179 117L144 177H214Z" fill="#ffe091"/>
+  <path d="M179 128L156 177H202Z" fill="#784b44"/>
+  <path d="M179 129L169 177H156Z" fill="#ffad56"/>
+  <path d="M113 119l-40 58m106-58 45 58" fill="none" stroke="#fff3bb" stroke-width="1.7"/>
+  <path d="M0 151Q63 167 109 210H0ZM300 141Q254 155 211 191L165 210H300Z" fill="#429676"/>
+  <path d="M0 181Q20 168 44 190Q67 185 80 210H0ZM238 210Q240 190 266 190Q280 166 300 174V210Z" fill="#21716b"/>
+  <path d="M36 176l3 4m10-9 3 4m10 12 2 3m176-11 3-4m26-6 2-4m-46 26 2-4" stroke="#ffe197" stroke-width="4" stroke-linecap="round"/>
+</svg>
