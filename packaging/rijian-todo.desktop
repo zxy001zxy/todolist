@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=日笺清单
+GenericName=Todo List
+Comment=添加待办事项，按日期管理任务
+Exec=/usr/bin/rijian-todo
+TryExec=/usr/bin/rijian-todo
+Icon=rijian-todo
+Terminal=false
+Categories=Office;ProjectManagement;
+Keywords=todo;rijian;清单;待办;任务;日历;

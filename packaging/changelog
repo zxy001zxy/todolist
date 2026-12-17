@@ -1,0 +1,6 @@
+rijian-todo (1.0.0) unstable; urgency=medium
+
+  * 首次打包日笺清单，包含按日管理任务、图片粘贴与预览、
+    折叠日历、每周插图、窗口置顶和登录自启动。
+
+ -- Rijian Todo <rijian-todo@localhost>  Thu, 17 Dec 2026 13:22:00 +0800

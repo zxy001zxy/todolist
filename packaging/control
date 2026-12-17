@@ -1,0 +1,10 @@
+Package: rijian-todo
+Section: utils
+Priority: optional
+Architecture: all
+Maintainer: Rijian Todo <rijian-todo@localhost>
+Depends: python3 (>= 3.10), python3-pyqt5 (>= 5.15), python3-pyqt5.qtsvg, libsqlite3-0 (>= 3.35)
+Recommends: fonts-noto-cjk, qttranslations5-l10n
+Description: 日笺清单 - 轻量级桌面待办应用
+ 按日期管理任务，支持多行备注、从剪贴板粘贴图片、日历浏览和窗口置顶。
+ 任务和图片保存在当前用户的本地 SQLite 数据库中。默认在登录桌面时启动。
